@@ -7,5 +7,5 @@ timezone: Asia/Shanghai
 header_pages:
   - index.md
   - posts.md
-  - friends.md
+  - friends.html
   - about.md
