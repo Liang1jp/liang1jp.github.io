@@ -32,7 +32,3 @@ permalink: /posts/
 {% endfor %}
 </ul>
 {% endfor %}
-{% endfor %}
-</ul>
-{% endfor %}
-{% endfor %}
