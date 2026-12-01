@@ -11,7 +11,7 @@ permalink: /about/
 ##  我  是  谁  ？
 
 - 半个RMer  还在培训中
-- 半个美国作息  也在尝试考业余无线电执照中
+- 半个美国作息  已经拿下业余无线电A证
 - 粥p 音游人(?zdjd)
 - 不了解硬件 (真的)
 - 喜欢下雨的时候猫在宿舍
@@ -27,4 +27,5 @@ permalink: /about/
 ## ABOUT   ME
 
 - 邮箱：2330963270@qq.com
+- BA4TXF
 - GitHub：https://github.com/Liang1jp
